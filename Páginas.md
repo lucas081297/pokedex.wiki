@@ -33,7 +33,7 @@ Aqui é onde podem ser visualizados todas as estatísticas de um pokemon
 
 * Pokemon: Recebe os dados de um pokemon via apiGetPokemons [link aqui]
 
-* isLoading: Variável de controle que tem seu valor verdadeiro depois que os dados de um pokemon é carregado. Controla quando os dados são exibidos na página
+* isLoading: Variável de controle que tem seu valor falso depois que os dados de um pokemon é carregado. Controla quando os dados são exibidos na página
 
 * apiError: Tem seu valor verdadeiro quando ocorre um erro de requisição da API e mostra uma imagem de Erro na página.
 
@@ -107,7 +107,7 @@ Aqui são mostrados os top campeões de batalhas
 
 ### Variáveis, Funções e Metodos
 
-* isLoaded: 88888888888888888
+* isLoaded: Variável de controle que tem seu valor verdadeiro depois que os dados de um pokemon é carregado. Controla quando os dados são exibidos na página
 
 * apiError: Tem seu valor verdadeiro quando ocorre um erro de requisição da API e mostra uma imagem de Erro na página.
 
