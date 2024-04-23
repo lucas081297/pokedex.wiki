@@ -31,7 +31,7 @@ Aqui é onde podem ser visualizados todas as estatísticas de um pokemon
 
 ### Variáveis, Funções e Metodos
 
-* Pokemon: Recebe os dados de um pokemon via apiGetPokemons [link aqui]
+* Pokemon: Recebe os dados de um pokemon via apiGetPokemons
 
 * isLoading: Variável de controle que tem seu valor falso depois que os dados de um pokemon é carregado. Controla quando os dados são exibidos na página
 
